@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Locais Próximos</title>
+</head>
+<body>
+    <h1>Locais Próximos</h1>
+    <select id="locationSelect">
+        <option value="">Selecione um local</option>
+        <option value="restaurante">Restaurante</option>
+        <option value="shopping">Shopping</option>
+        <option value="hospital">Hospital</option>
+        <option value="escola">Escola</option>
+        <option value="banco">Banco</option>
+        <option value="farmacia">Farmácia</option>
+        <option value="posto">Posto de Gasolina</option>
+        <option value="academia">Academia</option>
+        <option value="mercado">Mercado</option>
+        <option value="padaria">Padaria</option>
+        <option value="igreja">Igreja</option>
+        </select>
+
+        <button id="getLocationBtn">Buscar</button>
+    <div id="mapa" style="height: 500px;"></div>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>
